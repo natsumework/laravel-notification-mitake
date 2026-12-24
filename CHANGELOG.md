@@ -2,7 +2,7 @@
 
 All notable changes to `laravel-notification-mitake` will be documented in this file
 
-## Unreleased
+## 1.4.0 - 2026-12-24
 
 - Add support for Laravel 13
 
